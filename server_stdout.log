@@ -1,0 +1,999 @@
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Migrating employee_payroll_records: adding lop_days column
+[DB] Migrating employee_payroll_records: adding lop_amount column
+[DB] Migrating employee_payroll_records: adding pf_amount column
+[DB] Migrating employee_payroll_records: adding ot_pay column
+[DB] Migrating employee_payroll_records: adding sales_commission column
+[DB] Migrating employee_payroll_records: adding vpf_amount column
+[DB] Migrating employee_payroll_records: adding other_deductions column
+[DB] Migrating employee_payroll_records: adding bonus_amount column
+[DB] Migrating employee_payroll_records: adding increment_amount column
+[DB] Migrating employee_payroll_records: adding promotion_amount column
+[DB] Migrating employee_payroll_records: adding hra column
+[DB] Migrating employee_payroll_records: adding special_allowance column
+[DB] Migrating employee_payroll_records: adding payroll_status column
+[DB] Migrating payroll_jobs: adding component_summary column
+[DB] Migrating payroll_jobs: adding validation_status column
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+[LOGIN] Attempt: vidhya.hr
+[LOGIN] OK: vidhya.hr as HR
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+

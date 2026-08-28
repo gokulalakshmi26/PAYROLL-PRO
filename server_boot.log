@@ -1,0 +1,1500 @@
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.185.223.109:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 694-581-174
+127.0.0.1 - - [25/Aug/2026 15:44:31] "POST /api/login HTTP/1.1" 200 -
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022', 'F0023']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 2
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 2
+Wage Sheet rows updated with LOP Pay: 2
+Wage Sheet LOP Pay values present (non-zero): 2
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:44:32] "POST /api/upload-monthly HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:44:43] "POST /api/login HTTP/1.1" 200 -
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022', 'F0023']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 2
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 2
+Wage Sheet rows updated with LOP Pay: 2
+Wage Sheet LOP Pay values present (non-zero): 2
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:44:43] "POST /api/upload-monthly HTTP/1.1" 200 -
+Run Payroll loading from temporary file. Records: 28
+DEBUG: Successfully dispatched job to background processor.
+127.0.0.1 - - [25/Aug/2026 15:44:43] "POST /api/run-payroll HTTP/1.1" 202 -
+--- Payroll Processing Started ---
+Loading pre-processed monthly data from job parameters.
+DEBUG: Code column 'Code' has 28 valid codes, 0 invalid/NaN out of 28
+Loading master file from: d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet to enrich monthly data.
+DEBUG: Master rows=30, Monthly rows=28, Expected matched employees=28
+Successfully enriched monthly data with master file (merge). New shape: (28, 115)
+DEBUG: All expected employees present after merge. Count=28
+========== INCREMENT DEBUG ==========
+Increment Amount column exists: True
+Employees with increment: 1
+Total increment amount: 3000.00
+=====================================
+PRE-LOOP: Verified 'Increment Amount' column with 1 employees
+
+========== DEBUG: Employee 1 (F0001) ==========
+Employee ID: F0001
+Employee row/index: 0
+Basic Salary (from fixed_basic_col): 142632.0
+HRA input (from hra_col): 64184.4
+Initial Inclusion (inclusion_original): 128376.9
+Static Exclusion (static_exclusion): 75624.4
+LOP Days input: 0.0
+Calculated PF Amount: 15405.23
+Calculated New Inclusion: 128376.9
+Calculated New Exclusion: 91029.63
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0001 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 2 (F0002) ==========
+Employee ID: F0002
+Employee row/index: 1
+Basic Salary (from fixed_basic_col): 72422.0
+HRA input (from hra_col): 36211.0
+Initial Inclusion (inclusion_original): 111945.0
+Static Exclusion (static_exclusion): 51440.0
+LOP Days input: 0.0
+Calculated PF Amount: 13433.4
+Calculated New Inclusion: 111945.0
+Calculated New Exclusion: 64873.4
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0002 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 3 (F0003) ==========
+Employee ID: F0003
+Employee row/index: 2
+Basic Salary (from fixed_basic_col): 99450.0
+HRA input (from hra_col): 41437.5
+Initial Inclusion (inclusion_original): 82875.0
+Static Exclusion (static_exclusion): 42770.83
+LOP Days input: 0.0
+Calculated PF Amount: 9945.0
+Calculated New Inclusion: 82875.0
+Calculated New Exclusion: 52715.83
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0003 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 4 (F0005) ==========
+Employee ID: F0005
+Employee row/index: 3
+Basic Salary (from fixed_basic_col): 83130.0
+HRA input (from hra_col): 41565.0
+Initial Inclusion (inclusion_original): 128732.0
+Static Exclusion (static_exclusion): 115203.0
+LOP Days input: 0.0
+Calculated PF Amount: 15447.84
+Calculated New Inclusion: 128732.0
+Calculated New Exclusion: 130650.84
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0005 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 5 (F0007) ==========
+Employee ID: F0007
+Employee row/index: 4
+Basic Salary (from fixed_basic_col): 49758.0
+HRA input (from hra_col): 24879.0
+Initial Inclusion (inclusion_original): 76410.0
+Static Exclusion (static_exclusion): 36406.0
+LOP Days input: 0.0
+Calculated PF Amount: 9169.2
+Calculated New Inclusion: 76410.0
+Calculated New Exclusion: 45575.2
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0007 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 6 (F0009) ==========
+Employee ID: F0009
+Employee row/index: 5
+Basic Salary (from fixed_basic_col): 35286.0
+HRA input (from hra_col): 17643.0
+Initial Inclusion (inclusion_original): 53721.0
+Static Exclusion (static_exclusion): 26806.0
+LOP Days input: 0.0
+Calculated PF Amount: 6446.52
+Calculated New Inclusion: 53721.0
+Calculated New Exclusion: 33252.52
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0009 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0010 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0011 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0012 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0013 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0014 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0015 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0016 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0017 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0018 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0019 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0020 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0021 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0022 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0023 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0024 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0025 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0026 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0027 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0028 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0029 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0030 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0031 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+DEBUG: Final wage sheet constructed dynamically with 138 columns.
+
+========== SALES COMMISSION DEBUG ==========
+Sales Commission file uploaded: False
+Sales Commission records read: 0
+Valid records: 4
+Employees matched: 4
+Existing Sales Commission logic executed: YES
+Calculated/final Commission results: 4
+Wage Sheet rows updated: 28
+Final Commission Amount values written: 4
+Final Excel verified: YES
+=============================================
+
+========== INCREMENT DEBUG ==========
+Increment file/data available: False
+Increment records read: 0
+Valid increment records: 1
+Employees matched: 1
+Existing increment logic executed: YES
+Increment results generated: 1
+Wage Sheet rows updated: 28
+Increment Amount values written: 1
+Final Excel verified: YES
+======================================
+
+========== FINAL WAGE SHEET VERIFICATION ==========
+'Commission Amount' in final output: True
+'Increment Amount' in final output: True
+Commission Amount - rows with values: 4/28, Total: 20000.00
+Increment Amount - rows with values: 1/28, Total: 3000.00
+==================================================
+========== FINAL LOP VALIDATION ==========
+LOP calculation completed: True
+LOP records calculated: 28
+Wage Sheet LOP values present: 2
+========== FINAL VPF / LOP REVERSAL VALIDATION ==========
+VPF applied to: 0 employees, total = 0.00
+LOP Reversal applied to: 0 employees, total days = 0.00, total pay = 0.00
+========== FINAL BONUS VALIDATION ==========
+Bonus Amount column exists: True
+Bonus Amount non-empty count: 28
+Bonus Amount non-zero count: 4
+Relevant rows with bonus:
+  Employee ID  Employee Name  Bonus Amount
+0       F0001         Karnan      18495.02
+1       F0002   Karthiyayini        7000.0
+2       F0003         Selvam       15431.9
+3       F0005  Marudha Muthu        7000.0
+DEBUG: Processed employees count: 28; Expected: 28
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: fixed special allowance
+HRA processed for 28 employees
+Special Allowance processed for 28 employees
+HRA processed for 28 employees (28 non-zero)
+Special Allowance processed for 28 employees (27 non-zero)
+Component summary for this run: []
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1598: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  saved_df["_verify_id_"] = saved_df[saved_id_col].apply(normalize_id)
+Final Excel verification passed for 28 employee(s).
+Database synchronized: 28 employee payroll record(s) written for job 155.
+--- Payroll Completed Successfully ---
+127.0.0.1 - - [25/Aug/2026 15:44:51] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:44:51] "GET /api/payroll-job/155 HTTP/1.1" 200 -
+ * Detected change in 'D:\\Portfolio\\UPDATED_WITH_DB\\Modules\\module_9_download.py', reloading
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 694-581-174
+ * Detected change in 'D:\\Portfolio\\UPDATED_WITH_DB\\lop_processing_with_validation.py', reloading
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 694-581-174
+ * Detected change in 'D:\\Portfolio\\UPDATED_WITH_DB\\lop_processing_with_validation.py', reloading
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 694-581-174
+127.0.0.1 - - [25/Aug/2026 15:47:55] "POST /api/login HTTP/1.1" 200 -
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022', 'F0023']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 2
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 2
+Wage Sheet rows updated with LOP Pay: 2
+Wage Sheet LOP Pay values present (non-zero): 2
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:47:56] "POST /api/upload-monthly HTTP/1.1" 200 -
+Run Payroll loading from temporary file. Records: 28
+DEBUG: Successfully dispatched job to background processor.
+127.0.0.1 - - [25/Aug/2026 15:47:56] "POST /api/run-payroll HTTP/1.1" 202 -
+--- Payroll Processing Started ---
+Loading pre-processed monthly data from job parameters.
+DEBUG: Code column 'Code' has 28 valid codes, 0 invalid/NaN out of 28
+Loading master file from: d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet to enrich monthly data.
+DEBUG: Master rows=30, Monthly rows=28, Expected matched employees=28
+Successfully enriched monthly data with master file (merge). New shape: (28, 115)
+DEBUG: All expected employees present after merge. Count=28
+========== INCREMENT DEBUG ==========
+Increment Amount column exists: True
+Employees with increment: 1
+Total increment amount: 3000.00
+=====================================
+PRE-LOOP: Verified 'Increment Amount' column with 1 employees
+
+========== DEBUG: Employee 1 (F0001) ==========
+Employee ID: F0001
+Employee row/index: 0
+Basic Salary (from fixed_basic_col): 142632.0
+HRA input (from hra_col): 64184.4
+Initial Inclusion (inclusion_original): 128376.9
+Static Exclusion (static_exclusion): 75624.4
+LOP Days input: 0.0
+Calculated PF Amount: 15405.23
+Calculated New Inclusion: 128376.9
+Calculated New Exclusion: 91029.63
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0001 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 2 (F0002) ==========
+Employee ID: F0002
+Employee row/index: 1
+Basic Salary (from fixed_basic_col): 72422.0
+HRA input (from hra_col): 36211.0
+Initial Inclusion (inclusion_original): 111945.0
+Static Exclusion (static_exclusion): 51440.0
+LOP Days input: 0.0
+Calculated PF Amount: 13433.4
+Calculated New Inclusion: 111945.0
+Calculated New Exclusion: 64873.4
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0002 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 3 (F0003) ==========
+Employee ID: F0003
+Employee row/index: 2
+Basic Salary (from fixed_basic_col): 99450.0
+HRA input (from hra_col): 41437.5
+Initial Inclusion (inclusion_original): 82875.0
+Static Exclusion (static_exclusion): 42770.83
+LOP Days input: 0.0
+Calculated PF Amount: 9945.0
+Calculated New Inclusion: 82875.0
+Calculated New Exclusion: 52715.83
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0003 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 4 (F0005) ==========
+Employee ID: F0005
+Employee row/index: 3
+Basic Salary (from fixed_basic_col): 83130.0
+HRA input (from hra_col): 41565.0
+Initial Inclusion (inclusion_original): 128732.0
+Static Exclusion (static_exclusion): 115203.0
+LOP Days input: 0.0
+Calculated PF Amount: 15447.84
+Calculated New Inclusion: 128732.0
+Calculated New Exclusion: 130650.84
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0005 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 5 (F0007) ==========
+Employee ID: F0007
+Employee row/index: 4
+Basic Salary (from fixed_basic_col): 49758.0
+HRA input (from hra_col): 24879.0
+Initial Inclusion (inclusion_original): 76410.0
+Static Exclusion (static_exclusion): 36406.0
+LOP Days input: 0.0
+Calculated PF Amount: 9169.2
+Calculated New Inclusion: 76410.0
+Calculated New Exclusion: 45575.2
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0007 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 6 (F0009) ==========
+Employee ID: F0009
+Employee row/index: 5
+Basic Salary (from fixed_basic_col): 35286.0
+HRA input (from hra_col): 17643.0
+Initial Inclusion (inclusion_original): 53721.0
+Static Exclusion (static_exclusion): 26806.0
+LOP Days input: 0.0
+Calculated PF Amount: 6446.52
+Calculated New Inclusion: 53721.0
+Calculated New Exclusion: 33252.52
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0009 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0010 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0011 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0012 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0013 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0014 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0015 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0016 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0017 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0018 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0019 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0020 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0021 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0022 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0023 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0024 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0025 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0026 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0027 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0028 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0029 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0030 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0031 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+DEBUG: Final wage sheet constructed dynamically with 138 columns.
+
+========== SALES COMMISSION DEBUG ==========
+Sales Commission file uploaded: False
+Sales Commission records read: 0
+Valid records: 4
+Employees matched: 4
+Existing Sales Commission logic executed: YES
+Calculated/final Commission results: 4
+Wage Sheet rows updated: 28
+Final Commission Amount values written: 4
+Final Excel verified: YES
+=============================================
+
+========== INCREMENT DEBUG ==========
+Increment file/data available: False
+Increment records read: 0
+Valid increment records: 1
+Employees matched: 1
+Existing increment logic executed: YES
+Increment results generated: 1
+Wage Sheet rows updated: 28
+Increment Amount values written: 1
+Final Excel verified: YES
+======================================
+
+========== FINAL WAGE SHEET VERIFICATION ==========
+'Commission Amount' in final output: True
+'Increment Amount' in final output: True
+Commission Amount - rows with values: 4/28, Total: 20000.00
+Increment Amount - rows with values: 1/28, Total: 3000.00
+==================================================
+========== FINAL LOP VALIDATION ==========
+LOP calculation completed: True
+LOP records calculated: 28
+Wage Sheet LOP values present: 2
+========== FINAL VPF / LOP REVERSAL VALIDATION ==========
+VPF applied to: 0 employees, total = 0.00
+LOP Reversal applied to: 0 employees, total days = 0.00, total pay = 0.00
+========== FINAL BONUS VALIDATION ==========
+Bonus Amount column exists: True
+Bonus Amount non-empty count: 28
+Bonus Amount non-zero count: 4
+Relevant rows with bonus:
+  Employee ID  Employee Name  Bonus Amount
+0       F0001         Karnan      18495.02
+1       F0002   Karthiyayini        7000.0
+2       F0003         Selvam       15431.9
+3       F0005  Marudha Muthu        7000.0
+DEBUG: Processed employees count: 28; Expected: 28
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: Other Allowance
+HRA processed for 28 employees
+Special Allowance processed for 28 employees
+HRA processed for 28 employees (28 non-zero)
+Special Allowance processed for 28 employees (27 non-zero)
+Component summary for this run: []
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1598: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  saved_df["_verify_id_"] = saved_df[saved_id_col].apply(normalize_id)
+Final Excel verification passed for 28 employee(s).
+Database synchronized: 28 employee payroll record(s) written for job 156.
+--- Payroll Completed Successfully ---
+127.0.0.1 - - [25/Aug/2026 15:48:04] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:48:04] "GET /api/payroll-job/156 HTTP/1.1" 200 -
+ * Detected change in 'D:\\Portfolio\\UPDATED_WITH_DB\\lop_processing_with_validation.py', reloading
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 694-581-174
+127.0.0.1 - - [25/Aug/2026 15:51:03] "POST /api/login HTTP/1.1" 200 -
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022', 'F0023']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 2
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 2
+Wage Sheet rows updated with LOP Pay: 2
+Wage Sheet LOP Pay values present (non-zero): 2
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:51:03] "POST /api/upload-monthly HTTP/1.1" 200 -
+Run Payroll loading from temporary file. Records: 28
+DEBUG: Successfully dispatched job to background processor.
+127.0.0.1 - - [25/Aug/2026 15:51:03] "POST /api/run-payroll HTTP/1.1" 202 -
+--- Payroll Processing Started ---
+Loading pre-processed monthly data from job parameters.
+DEBUG: Code column 'Code' has 28 valid codes, 0 invalid/NaN out of 28
+Loading master file from: d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet to enrich monthly data.
+DEBUG: Master rows=30, Monthly rows=28, Expected matched employees=28
+Successfully enriched monthly data with master file (merge). New shape: (28, 115)
+DEBUG: All expected employees present after merge. Count=28
+========== INCREMENT DEBUG ==========
+Increment Amount column exists: True
+Employees with increment: 1
+Total increment amount: 3000.00
+=====================================
+PRE-LOOP: Verified 'Increment Amount' column with 1 employees
+
+========== DEBUG: Employee 1 (F0001) ==========
+Employee ID: F0001
+Employee row/index: 0
+Basic Salary (from fixed_basic_col): 142632.0
+HRA input (from hra_col): 64184.4
+Initial Inclusion (inclusion_original): 128376.9
+Static Exclusion (static_exclusion): 75624.4
+LOP Days input: 0.0
+Calculated PF Amount: 15405.23
+Calculated New Inclusion: 128376.9
+Calculated New Exclusion: 91029.63
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0001 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 2 (F0002) ==========
+Employee ID: F0002
+Employee row/index: 1
+Basic Salary (from fixed_basic_col): 72422.0
+HRA input (from hra_col): 36211.0
+Initial Inclusion (inclusion_original): 111945.0
+Static Exclusion (static_exclusion): 51440.0
+LOP Days input: 0.0
+Calculated PF Amount: 13433.4
+Calculated New Inclusion: 111945.0
+Calculated New Exclusion: 64873.4
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0002 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 3 (F0003) ==========
+Employee ID: F0003
+Employee row/index: 2
+Basic Salary (from fixed_basic_col): 99450.0
+HRA input (from hra_col): 41437.5
+Initial Inclusion (inclusion_original): 82875.0
+Static Exclusion (static_exclusion): 42770.83
+LOP Days input: 0.0
+Calculated PF Amount: 9945.0
+Calculated New Inclusion: 82875.0
+Calculated New Exclusion: 52715.83
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0003 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 4 (F0005) ==========
+Employee ID: F0005
+Employee row/index: 3
+Basic Salary (from fixed_basic_col): 83130.0
+HRA input (from hra_col): 41565.0
+Initial Inclusion (inclusion_original): 128732.0
+Static Exclusion (static_exclusion): 115203.0
+LOP Days input: 0.0
+Calculated PF Amount: 15447.84
+Calculated New Inclusion: 128732.0
+Calculated New Exclusion: 130650.84
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0005 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 5 (F0007) ==========
+Employee ID: F0007
+Employee row/index: 4
+Basic Salary (from fixed_basic_col): 49758.0
+HRA input (from hra_col): 24879.0
+Initial Inclusion (inclusion_original): 76410.0
+Static Exclusion (static_exclusion): 36406.0
+LOP Days input: 0.0
+Calculated PF Amount: 9169.2
+Calculated New Inclusion: 76410.0
+Calculated New Exclusion: 45575.2
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0007 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 6 (F0009) ==========
+Employee ID: F0009
+Employee row/index: 5
+Basic Salary (from fixed_basic_col): 35286.0
+HRA input (from hra_col): 17643.0
+Initial Inclusion (inclusion_original): 53721.0
+Static Exclusion (static_exclusion): 26806.0
+LOP Days input: 0.0
+Calculated PF Amount: 6446.52
+Calculated New Inclusion: 53721.0
+Calculated New Exclusion: 33252.52
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0009 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0010 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0011 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0012 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0013 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0014 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0015 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0016 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0017 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0018 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0019 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0020 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0021 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0022 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0023 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0024 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0025 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0026 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0027 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0028 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0029 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0030 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0031 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+DEBUG: Final wage sheet constructed dynamically with 138 columns.
+
+========== SALES COMMISSION DEBUG ==========
+Sales Commission file uploaded: False
+Sales Commission records read: 0
+Valid records: 4
+Employees matched: 4
+Existing Sales Commission logic executed: YES
+Calculated/final Commission results: 4
+Wage Sheet rows updated: 28
+Final Commission Amount values written: 4
+Final Excel verified: YES
+=============================================
+
+========== INCREMENT DEBUG ==========
+Increment file/data available: False
+Increment records read: 0
+Valid increment records: 1
+Employees matched: 1
+Existing increment logic executed: YES
+Increment results generated: 1
+Wage Sheet rows updated: 28
+Increment Amount values written: 1
+Final Excel verified: YES
+======================================
+
+========== FINAL WAGE SHEET VERIFICATION ==========
+'Commission Amount' in final output: True
+'Increment Amount' in final output: True
+Commission Amount - rows with values: 4/28, Total: 20000.00
+Increment Amount - rows with values: 1/28, Total: 3000.00
+==================================================
+========== FINAL LOP VALIDATION ==========
+LOP calculation completed: True
+LOP records calculated: 28
+Wage Sheet LOP values present: 2
+========== FINAL VPF / LOP REVERSAL VALIDATION ==========
+VPF applied to: 0 employees, total = 0.00
+LOP Reversal applied to: 0 employees, total days = 0.00, total pay = 0.00
+========== FINAL BONUS VALIDATION ==========
+Bonus Amount column exists: True
+Bonus Amount non-empty count: 28
+Bonus Amount non-zero count: 4
+Relevant rows with bonus:
+  Employee ID  Employee Name  Bonus Amount
+0       F0001         Karnan      18495.02
+1       F0002   Karthiyayini        7000.0
+2       F0003         Selvam       15431.9
+3       F0005  Marudha Muthu        7000.0
+DEBUG: Processed employees count: 28; Expected: 28
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: Other Allowance
+HRA processed for 28 employees
+Special Allowance processed for 28 employees
+HRA processed for 28 employees (28 non-zero)
+Special Allowance processed for 28 employees (27 non-zero)
+Component summary for this run: []
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1598: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  saved_df["_verify_id_"] = saved_df[saved_id_col].apply(normalize_id)
+Final Excel verification passed for 28 employee(s).
+Database synchronized: 28 employee payroll record(s) written for job 157.
+--- Payroll Completed Successfully ---
+127.0.0.1 - - [25/Aug/2026 15:51:10] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:51:10] "GET /api/payroll-job/157 HTTP/1.1" 200 -
+ * Detected change in 'D:\\Portfolio\\UPDATED_WITH_DB\\Modules\\module_6_pfmode.py', reloading
+Starting PayrollPro …
+[DB] PostgreSQL connection pool created
+[DB] Tables ready
+[AUTH] ADMIN ready: angel.admin
+[AUTH] HR ready: vidhya.hr
+Application initialization complete. All modules registered.
+
+=============================================
+      PAYROLLPRO — PostgreSQL MODE           
+=============================================
+  DB   : payrollpro @ 127.0.0.1:5432
+  URL  : http://127.0.0.1:5000
+=============================================
+
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+[LOGIN] Attempt: angel.admin
+[LOGIN] OK: angel.admin as ADMIN
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 694-581-174
+127.0.0.1 - - [25/Aug/2026 15:52:31] "POST /api/login HTTP/1.1" 200 -
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022', 'F0023']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 2
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 2
+Wage Sheet rows updated with LOP Pay: 2
+Wage Sheet LOP Pay values present (non-zero): 2
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:52:31] "POST /api/upload-monthly HTTP/1.1" 200 -
+Run Payroll loading from temporary file. Records: 28
+DEBUG: Successfully dispatched job to background processor.
+127.0.0.1 - - [25/Aug/2026 15:52:31] "POST /api/run-payroll HTTP/1.1" 202 -
+--- Payroll Processing Started ---
+Loading pre-processed monthly data from job parameters.
+DEBUG: Code column 'Code' has 28 valid codes, 0 invalid/NaN out of 28
+Loading master file from: d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet to enrich monthly data.
+DEBUG: Master rows=30, Monthly rows=28, Expected matched employees=28
+Successfully enriched monthly data with master file (merge). New shape: (28, 115)
+DEBUG: All expected employees present after merge. Count=28
+========== INCREMENT DEBUG ==========
+Increment Amount column exists: True
+Employees with increment: 1
+Total increment amount: 3000.00
+=====================================
+PRE-LOOP: Verified 'Increment Amount' column with 1 employees
+
+========== DEBUG: Employee 1 (F0001) ==========
+Employee ID: F0001
+Employee row/index: 0
+Basic Salary (from fixed_basic_col): 128368.8
+HRA input (from hra_col): 64184.4
+Initial Inclusion (inclusion_original): 128376.9
+Static Exclusion (static_exclusion): 75624.4
+LOP Days input: 0.0
+Calculated PF Amount: 15405.23
+Calculated New Inclusion: 128376.9
+Calculated New Exclusion: 91029.63
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0001 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 2 (F0002) ==========
+Employee ID: F0002
+Employee row/index: 1
+Basic Salary (from fixed_basic_col): 72422.0
+HRA input (from hra_col): 36211.0
+Initial Inclusion (inclusion_original): 111945.0
+Static Exclusion (static_exclusion): 51440.0
+LOP Days input: 0.0
+Calculated PF Amount: 13433.4
+Calculated New Inclusion: 111945.0
+Calculated New Exclusion: 64873.4
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0002 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 3 (F0003) ==========
+Employee ID: F0003
+Employee row/index: 2
+Basic Salary (from fixed_basic_col): 82875.0
+HRA input (from hra_col): 41437.5
+Initial Inclusion (inclusion_original): 82875.0
+Static Exclusion (static_exclusion): 42770.83
+LOP Days input: 0.0
+Calculated PF Amount: 9945.0
+Calculated New Inclusion: 82875.0
+Calculated New Exclusion: 52715.83
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0003 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 4 (F0005) ==========
+Employee ID: F0005
+Employee row/index: 3
+Basic Salary (from fixed_basic_col): 83130.0
+HRA input (from hra_col): 41565.0
+Initial Inclusion (inclusion_original): 128732.0
+Static Exclusion (static_exclusion): 115203.0
+LOP Days input: 0.0
+Calculated PF Amount: 15447.84
+Calculated New Inclusion: 128732.0
+Calculated New Exclusion: 130650.84
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0005 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 5 (F0007) ==========
+Employee ID: F0007
+Employee row/index: 4
+Basic Salary (from fixed_basic_col): 49758.0
+HRA input (from hra_col): 24879.0
+Initial Inclusion (inclusion_original): 76410.0
+Static Exclusion (static_exclusion): 36406.0
+LOP Days input: 0.0
+Calculated PF Amount: 9169.2
+Calculated New Inclusion: 76410.0
+Calculated New Exclusion: 45575.2
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0007 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+
+========== DEBUG: Employee 6 (F0009) ==========
+Employee ID: F0009
+Employee row/index: 5
+Basic Salary (from fixed_basic_col): 35286.0
+HRA input (from hra_col): 17643.0
+Initial Inclusion (inclusion_original): 53721.0
+Static Exclusion (static_exclusion): 26806.0
+LOP Days input: 0.0
+Calculated PF Amount: 6446.52
+Calculated New Inclusion: 53721.0
+Calculated New Exclusion: 33252.52
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0009 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0010 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0011 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0012 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0013 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0014 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0015 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0016 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0017 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0018 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0019 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0020 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0021 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0022 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0023 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0024 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0025 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0026 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0027 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0028 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0029 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0030 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0031 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+DEBUG: Final wage sheet constructed dynamically with 138 columns.
+
+========== SALES COMMISSION DEBUG ==========
+Sales Commission file uploaded: False
+Sales Commission records read: 0
+Valid records: 4
+Employees matched: 4
+Existing Sales Commission logic executed: YES
+Calculated/final Commission results: 4
+Wage Sheet rows updated: 28
+Final Commission Amount values written: 4
+Final Excel verified: YES
+=============================================
+
+========== INCREMENT DEBUG ==========
+Increment file/data available: False
+Increment records read: 0
+Valid increment records: 1
+Employees matched: 1
+Existing increment logic executed: YES
+Increment results generated: 1
+Wage Sheet rows updated: 28
+Increment Amount values written: 1
+Final Excel verified: YES
+======================================
+
+========== FINAL WAGE SHEET VERIFICATION ==========
+'Commission Amount' in final output: True
+'Increment Amount' in final output: True
+Commission Amount - rows with values: 4/28, Total: 20000.00
+Increment Amount - rows with values: 1/28, Total: 3000.00
+==================================================
+========== FINAL LOP VALIDATION ==========
+LOP calculation completed: True
+LOP records calculated: 28
+Wage Sheet LOP values present: 2
+========== FINAL VPF / LOP REVERSAL VALIDATION ==========
+VPF applied to: 0 employees, total = 0.00
+LOP Reversal applied to: 0 employees, total days = 0.00, total pay = 0.00
+========== FINAL BONUS VALIDATION ==========
+Bonus Amount column exists: True
+Bonus Amount non-empty count: 28
+Bonus Amount non-zero count: 4
+Relevant rows with bonus:
+  Employee ID  Employee Name  Bonus Amount
+0       F0001         Karnan      18495.02
+1       F0002   Karthiyayini        7000.0
+2       F0003         Selvam       15431.9
+3       F0005  Marudha Muthu        7000.0
+DEBUG: Processed employees count: 28; Expected: 28
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: Other Allowance
+HRA processed for 28 employees
+Special Allowance processed for 28 employees
+HRA processed for 28 employees (28 non-zero)
+Special Allowance processed for 28 employees (27 non-zero)
+Component summary for this run: []
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1598: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  saved_df["_verify_id_"] = saved_df[saved_id_col].apply(normalize_id)
+Final Excel verification passed for 28 employee(s).
+Database synchronized: 28 employee payroll record(s) written for job 158.
+--- Payroll Completed Successfully ---
+127.0.0.1 - - [25/Aug/2026 15:52:39] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:52:39] "GET /api/payroll-job/158 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:55:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:55:34] "GET /api/setup-status HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:55:34] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:55:34] "GET /api/organization HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:55:34] "GET /api/master-status HTTP/1.1" 200 -
+Salary Hold not selected this cycle -- cleared any previously staged Salary Hold file.
+127.0.0.1 - - [25/Aug/2026 15:55:37] "POST /api/process-salary-hold-master HTTP/1.1" 200 -
+Salary Hold not selected this cycle -- cleared any previously staged Salary Hold file.
+127.0.0.1 - - [25/Aug/2026 15:56:01] "POST /api/process-salary-hold-master HTTP/1.1" 200 -
+Promotion processing started
+Promotion file: promotion.xlsx
+Master file (database/parquet): d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet
+Master file (existing Excel):   D:\Portfolio\UPDATED_WITH_DB\uploads\master_details.xlsx
+Master Employee ID column: code
+Promotion processing started (Master phase)
+Promotion records loaded: 1
+Promotion employee matched: F0021 | Promotion increment: 15563.0
+Master Promotion Amount updated for 1 employee(s)
+Writing changes to Master Excel...
+Promotion: Fixed Basic 51% formula preserved for F0021
+Promotion: Fixed HRA formula preserved for F0021
+Promotion: Conveyance formula preserved for F0021
+Promotion: Fixed Other Allowance formula preserved for F0021
+Promotion: Inclusion Total formula preserved for F0021
+Promotion: Exclusion Total formula preserved for F0021
+Promotion employee matched: F0021 | Promotion increment: 15563.0
+Promotion Excel: 1 employee(s) updated, 0 not found in workbook.
+Master file saved (database + existing Master Excel, no new file created)
+Master Promotion processing completed. Employees updated: 1
+Validation completed: Promotion Amount verified in the existing Master Excel file for 1 employee(s)
+127.0.0.1 - - [25/Aug/2026 15:56:02] "POST /api/process-promotion-master HTTP/1.1" 200 -
+Promotion processing started (applying pending Promotion to Monthly)
+Pending Promotion employees: 1
+Promotion processing started (Monthly phase)
+Monthly workbook opened, sheet='Sheet1'
+Promotion: Basic Pay formula preserved for F0021
+Promotion: House Rent Allowance (HRA) formula preserved for F0021
+Promotion: Conveyance Allowance formula preserved for F0021
+Promotion: Fixed Other Allowance formula preserved for F0021
+Promotion: Inclusion Total formula preserved for F0021
+Promotion: Exclusion Total formula preserved for F0021
+Promotion employee matched: F0021 | Promotion increment: 15563.0
+Monthly Promotion processing completed (1 employee(s) updated)
+Promotion applied to Monthly. Summary: {'employees_processed': 1, 'employees_matched_master': 1, 'monthly_updated': 1, 'monthly_missing': 0}
+Promotion processing completed successfully
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['', 'F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 6
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 6
+Wage Sheet rows updated with LOP Pay: 6
+Wage Sheet LOP Pay values present (non-zero): 6
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:56:25] "POST /api/upload-monthly HTTP/1.1" 200 -
+Run Payroll loading from temporary file. Records: 73
+WARNING: Only 27/73 records have valid Code values. This may result in incomplete payroll.
+DEBUG: Successfully dispatched job to background processor.
+127.0.0.1 - - [25/Aug/2026 15:56:32] "POST /run-payroll HTTP/1.1" 202 -
+127.0.0.1 - - [25/Aug/2026 15:56:32] "GET /api/payroll-job/159 HTTP/1.1" 200 -
+--- Payroll Processing Started ---
+Loading pre-processed monthly data from job parameters.
+DEBUG: Code column 'Code' has 27 valid codes, 46 invalid/NaN out of 73
+Loading master file from: d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet to enrich monthly data.
+DEBUG: Master rows=30, Monthly rows=73, Expected matched employees=27
+Successfully enriched monthly data with master file (merge). New shape: (73, 135)
+DEBUG: All expected employees present after merge. Count=27
+========== INCREMENT DEBUG ==========
+Increment Amount column exists: True
+Employees with increment: 1
+Total increment amount: 3000.00
+=====================================
+OT Applied
+PRE-LOOP: Verified 'Increment Amount' column with 1 employees
+
+========== DEBUG: Employee 1 (F0001) ==========
+Employee ID: F0001
+Employee row/index: 0
+Basic Salary (from fixed_basic_col): 126784.0
+HRA input (from hra_col): 63392.0
+Initial Inclusion (inclusion_original): 197351.11
+Static Exclusion (static_exclusion): 98111.22
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 197351.11
+Calculated New Exclusion: 99911.22
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0001 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 2 (F0002) ==========
+Employee ID: F0002
+Employee row/index: 1
+Basic Salary (from fixed_basic_col): 61692.81
+HRA input (from hra_col): 30846.41
+Initial Inclusion (inclusion_original): 95360.56
+Static Exclusion (static_exclusion): 44038.37
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 95360.56
+Calculated New Exclusion: 45838.37
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0002 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 3 (F0003) ==========
+Employee ID: F0003
+Employee row/index: 2
+Basic Salary (from fixed_basic_col): 92083.33
+HRA input (from hra_col): 46041.67
+Initial Inclusion (inclusion_original): 142887.96
+Static Exclusion (static_exclusion): 63767.15
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 142887.96
+Calculated New Exclusion: 65567.15
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0003 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 4 (F0005) ==========
+Employee ID: F0005
+Employee row/index: 3
+Basic Salary (from fixed_basic_col): 61577.78
+HRA input (from hra_col): 30788.89
+Initial Inclusion (inclusion_original): 95357.04
+Static Exclusion (static_exclusion): 102212.08
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 95357.04
+Calculated New Exclusion: 104012.08
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0005 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 5 (F0007) ==========
+Employee ID: F0007
+Employee row/index: 4
+Basic Salary (from fixed_basic_col): 47915.11
+HRA input (from hra_col): 23957.56
+Initial Inclusion (inclusion_original): 73580.0
+Static Exclusion (static_exclusion): 33625.3
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 73580.0
+Calculated New Exclusion: 35425.3
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0007 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 6 (F0009) ==========
+Employee ID: F0009
+Employee row/index: 5
+Basic Salary (from fixed_basic_col): 28751.56
+HRA input (from hra_col): 14375.78
+Initial Inclusion (inclusion_original): 43772.67
+Static Exclusion (static_exclusion): 21442.48
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 43772.67
+Calculated New Exclusion: 23242.48
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0009 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: YES | OT applied: NO
+EMPLOYEE DEBUG: F0010 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0011 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0012 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0013 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0014 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0015 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0016 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0017 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0018 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0019 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0020 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0021 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0022 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0023 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0024 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0025 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0026 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0027 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0028 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0029 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0030 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+DEBUG: Final wage sheet constructed dynamically with 158 columns.
+
+========== SALES COMMISSION DEBUG ==========
+Sales Commission file uploaded: False
+Sales Commission records read: 0
+Valid records: 4
+Employees matched: 4
+Existing Sales Commission logic executed: YES
+Calculated/final Commission results: 4
+Wage Sheet rows updated: 27
+Final Commission Amount values written: 4
+Final Excel verified: YES
+=============================================
+
+========== INCREMENT DEBUG ==========
+Increment file/data available: False
+Increment records read: 0
+Valid increment records: 1
+Employees matched: 1
+Existing increment logic executed: YES
+Increment results generated: 1
+Wage Sheet rows updated: 27
+Increment Amount values written: 1
+Final Excel verified: YES
+======================================
+
+========== FINAL WAGE SHEET VERIFICATION ==========
+'Commission Amount' in final output: True
+'Increment Amount' in final output: True
+Commission Amount - rows with values: 4/27, Total: 20000.00
+Increment Amount - rows with values: 1/27, Total: 3000.00
+==================================================
+========== FINAL LOP VALIDATION ==========
+LOP calculation completed: True
+LOP records calculated: 27
+Wage Sheet LOP values present: 6
+========== FINAL VPF / LOP REVERSAL VALIDATION ==========
+VPF applied to: 0 employees, total = 0.00
+LOP Reversal applied to: 0 employees, total days = 0.00, total pay = 0.00
+========== FINAL BONUS VALIDATION ==========
+Bonus Amount column exists: True
+Bonus Amount non-empty count: 27
+Bonus Amount non-zero count: 4
+Relevant rows with bonus:
+  Employee ID  Employee Name  Bonus Amount
+0       F0001         Karnan      18495.02
+1       F0002   Karthiyayini        7000.0
+2       F0003         Selvam       15431.9
+3       F0005  Marudha Muthu        7000.0
+DEBUG: Processed employees count: 27; Expected: 27
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: Other Allowance
+HRA processed for 27 employees
+Special Allowance processed for 27 employees
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1507: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  output_df[_col] = resolved_values
+HRA processed for 27 employees (27 non-zero)
+Special Allowance processed for 27 employees (27 non-zero)
+Component summary for this run: [{'component': 'Overtime', 'status': 'Completed'}]
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1598: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  saved_df["_verify_id_"] = saved_df[saved_id_col].apply(normalize_id)
+Final Excel verification passed for 27 employee(s).
+Database synchronized: 27 employee payroll record(s) written for job 159.
+--- Payroll Completed Successfully ---
+127.0.0.1 - - [25/Aug/2026 15:56:36] "GET /api/payroll-job/159 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:57:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:57:30] "GET /api/setup-status HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:57:30] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:57:30] "GET /api/organization HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:57:30] "GET /api/master-status HTTP/1.1" 200 -
+Salary Hold not selected this cycle -- cleared any previously staged Salary Hold file.
+127.0.0.1 - - [25/Aug/2026 15:57:34] "POST /api/process-salary-hold-master HTTP/1.1" 200 -
+DEBUG: Master ID col=code, Monthly ID col=Code
+DEBUG: Master normalized IDs=29, Monthly normalized IDs=28
+DEBUG: Sample Monthly IDs=['', 'F0001', 'F0002', 'F0003', 'F0005', 'F0007', 'F0009', 'F0010', 'F0011', 'F0012', 'F0013', 'F0014', 'F0015', 'F0016', 'F0017', 'F0018', 'F0019', 'F0020', 'F0021', 'F0022']
+
+========== ATTENDANCE CONTINUE ==========
+Attendance file uploaded: True
+LOP Days column found: True
+Valid LOP records found (> 0): 6
+
+========== LOP CALCULATION STARTED IMMEDIATELY ==========
+
+========== LOP CALCULATION COMPLETED ==========
+Employees processed for LOP: 6
+Wage Sheet rows updated with LOP Pay: 6
+Wage Sheet LOP Pay values present (non-zero): 6
+Sales Commission file received = NO
+module_4_monthlques.py called = YES
+Sales Commission records processed = 0
+Employees matched = 0
+Commission results generated = 0
+Wage Sheet rows updated = 0
+Navigating to next page
+
+127.0.0.1 - - [25/Aug/2026 15:57:55] "POST /api/upload-monthly HTTP/1.1" 200 -
+Run Payroll loading from temporary file. Records: 33
+DEBUG: Successfully dispatched job to background processor.
+127.0.0.1 - - [25/Aug/2026 15:57:58] "POST /run-payroll HTTP/1.1" 202 -
+127.0.0.1 - - [25/Aug/2026 15:57:58] "GET /api/payroll-job/160 HTTP/1.1" 200 -
+--- Payroll Processing Started ---
+Loading pre-processed monthly data from job parameters.
+DEBUG: Code column 'Code' has 27 valid codes, 6 invalid/NaN out of 33
+Loading master file from: d:\Portfolio\UPDATED_WITH_DB\uploads\processed_master.parquet to enrich monthly data.
+DEBUG: Master rows=30, Monthly rows=33, Expected matched employees=27
+Successfully enriched monthly data with master file (merge). New shape: (33, 135)
+DEBUG: All expected employees present after merge. Count=27
+========== INCREMENT DEBUG ==========
+Increment Amount column exists: True
+Employees with increment: 1
+Total increment amount: 3000.00
+=====================================
+PRE-LOOP: Verified 'Increment Amount' column with 1 employees
+
+========== DEBUG: Employee 5 (F0001) ==========
+Employee ID: F0001
+Employee row/index: 4
+Basic Salary (from fixed_basic_col): 126784.0
+HRA input (from hra_col): 63392.0
+Initial Inclusion (inclusion_original): 197351.11
+Static Exclusion (static_exclusion): 98111.22
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 197351.11
+Calculated New Exclusion: 99911.22
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0001 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+
+========== DEBUG: Employee 6 (F0002) ==========
+Employee ID: F0002
+Employee row/index: 5
+Basic Salary (from fixed_basic_col): 61692.81
+HRA input (from hra_col): 30846.41
+Initial Inclusion (inclusion_original): 95360.56
+Static Exclusion (static_exclusion): 44038.37
+LOP Days input: 0.0
+Calculated PF Amount: 1800.0
+Calculated New Inclusion: 95360.56
+Calculated New Exclusion: 45838.37
+Final PF Amount in raw_df (before .loc update): 0.0
+Final New Inclusion in raw_df (before .loc update): 0.0
+==================================================
+EMPLOYEE DEBUG: F0002 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+EMPLOYEE DEBUG: F0003 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+EMPLOYEE DEBUG: F0005 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: YES | LOP applied: YES | OT applied: NO
+EMPLOYEE DEBUG: F0007 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: YES | OT applied: NO
+EMPLOYEE DEBUG: F0009 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: YES | OT applied: NO
+EMPLOYEE DEBUG: F0010 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0011 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0012 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0013 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0014 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0015 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0016 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0017 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0018 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0019 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0020 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0021 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0022 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0023 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0024 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0025 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0026 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0027 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0028 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0029 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+EMPLOYEE DEBUG: F0030 | Master match: YES | Monthly match: YES | Data fetched: YES | Calculation started: YES | PF calculated: YES | HRA calculated: YES | Inclusion: YES | Exclusion: YES | Bonus applied: NO | LOP applied: NO | OT applied: NO
+DEBUG: Final wage sheet constructed dynamically with 158 columns.
+
+========== SALES COMMISSION DEBUG ==========
+Sales Commission file uploaded: False
+Sales Commission records read: 0
+Valid records: 4
+Employees matched: 4
+Existing Sales Commission logic executed: YES
+Calculated/final Commission results: 4
+Wage Sheet rows updated: 27
+Final Commission Amount values written: 4
+Final Excel verified: YES
+=============================================
+
+========== INCREMENT DEBUG ==========
+Increment file/data available: False
+Increment records read: 0
+Valid increment records: 1
+Employees matched: 1
+Existing increment logic executed: YES
+Increment results generated: 1
+Wage Sheet rows updated: 27
+Increment Amount values written: 1
+Final Excel verified: YES
+======================================
+
+========== FINAL WAGE SHEET VERIFICATION ==========
+'Commission Amount' in final output: True
+'Increment Amount' in final output: True
+Commission Amount - rows with values: 4/27, Total: 20000.00
+Increment Amount - rows with values: 1/27, Total: 3000.00
+==================================================
+========== FINAL LOP VALIDATION ==========
+LOP calculation completed: True
+LOP records calculated: 27
+Wage Sheet LOP values present: 6
+========== FINAL VPF / LOP REVERSAL VALIDATION ==========
+VPF applied to: 0 employees, total = 0.00
+LOP Reversal applied to: 0 employees, total days = 0.00, total pay = 0.00
+========== FINAL BONUS VALIDATION ==========
+Bonus Amount column exists: True
+Bonus Amount non-empty count: 27
+Bonus Amount non-zero count: 4
+Relevant rows with bonus:
+  Employee ID  Employee Name  Bonus Amount
+4       F0001         Karnan      18495.02
+5       F0002   Karthiyayini        7000.0
+6       F0003         Selvam       15431.9
+7       F0005  Marudha Muthu        7000.0
+DEBUG: Processed employees count: 27; Expected: 27
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: Other Allowance
+HRA processed for 27 employees
+Special Allowance processed for 27 employees
+HRA processed for 27 employees (27 non-zero)
+Special Allowance processed for 27 employees (27 non-zero)
+Component summary for this run: []
+127.0.0.1 - - [25/Aug/2026 15:58:01] "GET /api/payroll-job/160 HTTP/1.1" 200 -
+D:\Portfolio\UPDATED_WITH_DB\Modules\module_6_pfmode.py:1598: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  saved_df["_verify_id_"] = saved_df[saved_id_col].apply(normalize_id)
+Final Excel verification passed for 27 employee(s).
+Database synchronized: 27 employee payroll record(s) written for job 160.
+--- Payroll Completed Successfully ---
+127.0.0.1 - - [25/Aug/2026 15:58:04] "GET /api/payroll-job/160 HTTP/1.1" 200 -
+HRA source column detected: House Rent Allowance (HRA)
+Special Allowance source column detected: Other Allowance
+HRA processed for 27 employees
+Special Allowance processed for 27 employees
+DEBUG: Found master source for Basic Salary: fixed basic 51%
+DEBUG: Found master source for Dearness Allowance: dearness allowance
+DEBUG: Found master source for HRA: house rent allowance (hra)
+DEBUG: Found master source for Special Allowance: fixed special allowance
+DEBUG: Found master source for ESI: employee esi .75%
+DEBUG: Found master source for Professional Tax: professional tax
+DEBUG: Found master source for Old Inclusion: inclusion total
+DEBUG: Found master source for Old Exclusion: exclusion total
+Final HRA and Special Allowance validation passed.
+Saved Wage Sheet HRA validation passed.
+Saved Wage Sheet Special Allowance validation passed.
+127.0.0.1 - - [25/Aug/2026 15:58:11] "GET /api/wage-sheet?month=08&year=2026 HTTP/1.1" 200 -
